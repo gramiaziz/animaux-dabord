@@ -12,11 +12,11 @@ export class Home {
   raw4n2b: string = ' '
   rawbhuh: string = ' '
   constructor(private title: Title, private meta: Meta) {
-    this.title.setTitle('Pink Hidden Salamander')
+    this.title.setTitle('Animaux dAbord')
     this.meta.addTags([
       {
         property: 'og:title',
-        content: 'Pink Hidden Salamander',
+        content: 'Animaux dAbord',
       },
     ])
   }
